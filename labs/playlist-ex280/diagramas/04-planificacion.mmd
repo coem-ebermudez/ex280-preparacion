@@ -1,0 +1,8 @@
+flowchart LR
+    D["Deployment"] --> P["Pod pendiente"]
+    P --> S["Scheduler"]
+    NS["nodeSelector"] --> S
+    T["Toleration"] --> S
+    M["Request de memoria"] --> S
+    N["Nodo worker: etiquetas y taints"] --> S
+    S -->|si todas las condiciones cumplen| N

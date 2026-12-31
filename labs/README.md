@@ -10,6 +10,7 @@ Usa esta sección para practicar objetivos del EX280 en un clúster autorizado. 
 | [`02-aplicaciones-y-red/`](02-aplicaciones-y-red/) | Despliegue, configuración, secretos, servicios, rutas, acceso externo y TLS |
 | [`03-identidad-y-seguridad/`](03-identidad-y-seguridad/) | Usuarios, grupos, roles, permisos, cuentas de servicio y SCC |
 | [`04-operaciones-del-cluster/`](04-operaciones-del-cluster/) | Cuotas, límites, operadores, tareas, planificación y escalado |
+| [`playlist-ex280/`](playlist-ex280/README.md) | Cinco prácticas didácticas originales inspiradas en temas de vídeos EX280 |
 
 Para cada ejercicio, crea un subdirectorio o archivo en el área correspondiente y parte de [`plantilla-lab.md`](plantilla-lab.md).
 

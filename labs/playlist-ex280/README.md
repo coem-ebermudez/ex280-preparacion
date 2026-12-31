@@ -2,6 +2,8 @@
 
 Cinco ejercicios **originales**, inspirados en la [lista de reproducción EX280](https://www.youtube.com/playlist?list=PLnFCwVWiQz4nE1Y4UPRzJdN9DReAoobMn). No son una transcripción ni una reproducción de los enunciados del autor, ni garantizan reflejar el examen real.
 
+Cada práctica presenta teoría y un diagrama antes del enunciado, objetivos observables, pasos para intentar el ejercicio, solución comentada, verificación, diagnóstico y limpieza. Los diagramas también están guardados como archivos Mermaid `.mmd` en [`diagramas/`](diagramas/).
+
 | Vídeo | Práctica | Evidencia consultada |
 |---|---|---|
 | [1. Proyecto, roles, cuota y base de datos](https://www.youtube.com/watch?v=250cIQ9hY64) | [Proyecto, RBAC y base de datos](01-proyecto-rbac-db.md) | La descripción indexada menciona roles de proyecto, cuota de dos pods y una base MySQL. |
@@ -19,3 +21,10 @@ Cinco ejercicios **originales**, inspirados en la [lista de reproducción EX280]
 - Los manifiestos son ejemplos educativos: ajusta imágenes, permisos, capacidades y versiones a tu entorno. No guardes contraseñas, tokens, kubeconfig ni claves privadas en el repositorio, historial o salidas compartidas.
 - Las guías se basan en OpenShift 4 y `Deployment` de Kubernetes; versión de EX280, comandos `oc`, APIs, políticas de proyecto y capacidades del clúster pueden diferir. Comprueba los [objetivos oficiales](https://www.redhat.com/en/services/training/red-hat-certified-openshift-administrator-exam), la documentación de tu versión y `oc <comando> --help`.
 - Todos los cambios y eliminaciones propuestos requieren revisar previamente que los nombres corresponden a recursos de prueba. No compartas salidas que incluyan información sensible.
+
+## Cómo practicar
+
+1. Lee contexto y requisitos; registra el estado original de recursos preexistentes.
+2. Intenta el enunciado con los pasos del ejercicio antes de consultar la solución. Los nombres, valores y restricciones son datos didácticos inventados.
+3. Verifica cada criterio, revisa los fallos sin suponer su causa y documenta lo aprendido.
+4. Limpia solo lo creado para el laboratorio y restaura cualquier ajuste preexistente. Si no puedes comprobar el estado original, detente.

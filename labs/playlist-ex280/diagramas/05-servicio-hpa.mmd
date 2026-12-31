@@ -1,0 +1,7 @@
+flowchart LR
+    SA["ServiceAccount"] --> P["Pods web"]
+    RB["RoleBinding view"] --> SA
+    H["HPA: 2 a 4"] -->|ajusta réplicas| D["Deployment web"]
+    D --> P
+    M["Métricas CPU"] --> H
+    R["Request CPU"] --> H

@@ -1,0 +1,7 @@
+flowchart LR
+    Q["ResourceQuota"] --> A["Admisión"]
+    L["LimitRange"] --> A
+    A --> P["Pod web"]
+    C["Cliente HTTPS"] --> R["Router TLS edge"]
+    R -->|HTTP| S["Service"]
+    S --> P

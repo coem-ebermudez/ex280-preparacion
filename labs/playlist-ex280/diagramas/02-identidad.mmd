@@ -1,0 +1,8 @@
+flowchart LR
+    U["Usuario"] --> O["OAuth del clúster"]
+    O --> I["Proveedor HTPasswd"]
+    I --> S["Secret htpasswd"]
+    O --> ID["Identidad autenticada"]
+    ID --> G["Grupo"]
+    G --> RB["RoleBinding view"]
+    RB --> P["Pods del proyecto"]

@@ -1,0 +1,11 @@
+flowchart LR
+    U["Usuario alumno"] --> RB["RoleBinding view"]
+    G["Grupo equipo-lab"] --> RE["RoleBinding edit"]
+    RB --> P["Proyecto"]
+    RE --> P
+    P --> Q["Cuota: 2 pods"]
+    P --> D["Deployment DB"]
+    S["Secret"] --> D
+    D --> POD["Pod MySQL"]
+    SV["Service interno"] --> POD
+    C["Cliente SQL"] --> SV
