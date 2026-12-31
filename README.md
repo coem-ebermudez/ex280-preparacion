@@ -62,6 +62,7 @@ Consulta las [instrucciones para notas](docs/notas/README.md) y la [guía de lab
 
 - [Despliegues: probes, recursos, variables y ajustes](docs/notas/despliegues-openshift.md)
 - [ImageStream e ImageStreamTag](docs/notas/imagestreams.md)
+- [Prácticas originales inspiradas en la lista de vídeos EX280](labs/playlist-ex280/README.md)
 
 ## Entorno y seguridad
 

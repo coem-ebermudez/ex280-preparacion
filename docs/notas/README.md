@@ -6,6 +6,7 @@ Guarda aquí notas breves y vinculadas a los objetivos oficiales del EX280. Sepa
 
 - [Despliegues en OpenShift](despliegues-openshift.md): probes, recursos, variables y operaciones habituales.
 - [ImageStream e ImageStreamTag](imagestreams.md): conceptos, resolución de nombres, comandos y diagramas.
+- [Prácticas inspiradas en los vídeos EX280](../../labs/playlist-ex280/README.md): cinco ejercicios con soluciones y criterios de verificación.
 
 ## Organización sugerida
 
