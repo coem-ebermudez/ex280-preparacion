@@ -2,6 +2,11 @@
 
 Guarda aquí notas breves y vinculadas a los objetivos oficiales del EX280. Separa conceptos, procedimientos y diferencias por versión. Para iniciar una nota, copia [`plantilla-tema.md`](plantilla-tema.md).
 
+## Guías disponibles
+
+- [Despliegues en OpenShift](despliegues-openshift.md): probes, recursos, variables y operaciones habituales.
+- [ImageStream e ImageStreamTag](imagestreams.md): conceptos, resolución de nombres, comandos y diagramas.
+
 ## Organización sugerida
 
 Puedes crear un archivo por tema o agruparlos en subcarpetas:

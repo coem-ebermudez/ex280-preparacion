@@ -58,6 +58,11 @@ Plan flexible de seis semanas; ajusta el ritmo a tu experiencia y disponibilidad
 
 Consulta las [instrucciones para notas](docs/notas/README.md) y la [guía de laboratorios](labs/README.md) para añadir material.
 
+### Guías prácticas
+
+- [Despliegues: probes, recursos, variables y ajustes](docs/notas/despliegues-openshift.md)
+- [ImageStream e ImageStreamTag](docs/notas/imagestreams.md)
+
 ## Entorno y seguridad
 
 - Usa únicamente un clúster de práctica al que tengas autorización y sigue sus instrucciones de acceso.
